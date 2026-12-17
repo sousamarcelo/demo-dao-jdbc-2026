@@ -6,8 +6,8 @@ public interface SellerDao {
 	
 	void insert(Seller obj);
 	void update(Seller ob);
-	void deleteById(Seller id);
-	Seller findById(Seller id);
+	void deleteById(int id);
+	Seller findById(int id);
 	List<Seller> findAll();
 
 }
